@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.2
+
+- **An egg or a fainted POKéMON no longer costs the party its frame** on Gold,
+  Silver and Crystal. Newer versions of the game read EGG and FNT off the
+  cartridge, and the panel was not handing over what they need to find it, so
+  a party with either one in it went back to the plain screen for the rest of
+  the session.
+
 ## 1.9.1
 
 - **On Gold, the hovered POKéMON walks and the carried one flashes with RULED
